@@ -7,7 +7,7 @@ formulario.addEventListener('submit', async(e) =>{
 
 
 try {    
-    const respuesta = await fetch('https://api.sheetbest.com/sheets/bde4a2d3-d6f9-4371-81cf-bf2c59587004', {
+    const respuesta = await fetch('https://api.sheetbest.com/sheets/1f062b76-84e3-4aaa-8f63-e1a1698041fe', {
         method: 'POST',
         mode: 'cors',
         headers: {
